@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CITY LIFE: TBILISI</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+  </script>
+</head>
+<body>
+  <div id="loading"><div class="loader"></div><h1>CITY LIFE: TBILISI</h1><p>ქალაქი იტვირთება...</p></div>
+  <div id="hud">
+    <header><div class="brand"><span>CL</span><div><b>CITY LIFE</b><small>TBILISI • OPEN WORLD</small></div></div>
+      <div class="stats"><div><small>ბალანსი</small><b id="money">₾ 250</b></div><div><small>მისიები</small><b id="missions">0 / 3</b></div></div>
+    </header>
+    <section id="mission"><small>მიმდინარე დავალება</small><b id="mission-title">ქალაქის გაცნობა</b><p id="mission-desc">მიდი ყვითელ მონიშნულ ადგილზე.</p><div class="progress"><i id="progress"></i></div></section>
+    <div id="toast"></div>
+    <div id="crosshair">+</div>
+    <div id="bottom"><span>WASD მოძრაობა</span><span>SHIFT სირბილი</span><span>E მანქანა</span><span>SPACE ხტომა / მუხრუჭი</span><span>მაუსი კამერა</span></div>
+    <button id="start">თამაშის დაწყება</button>
+  </div>
+  <script type="module" src="src/game.js"></script>
+</body>
+</html>
